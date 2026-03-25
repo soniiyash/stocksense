@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
